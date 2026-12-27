@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .DS_Store
 gateway_*.db
+# keep local only, not pushed
+TOOLS.md
+WannaGame-Redline-2026-Rules-20261227.pdf
+rule.md
